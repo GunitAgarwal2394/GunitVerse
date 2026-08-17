@@ -289,7 +289,7 @@ export default function GunitVerse() {
                 variant="outline"
                 onClick={() =>
                   window.open(
-                    "https://drive.google.com/file/d/1NLZI2DAV9FjAUzBrPmXYuynP4r4lC8h4/view?usp=sharing",
+                    "https://drive.google.com/file/d/1wCn0FCJOCqnofl2qQ967XPfrb1Lh0YdU/view?usp=sharing",
                     "_blank",
                   )
                 }
