@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,81601,t=>{t.q("/GunitVerse/_next/static/media/profile.13hw2acvyz2nm.jpg")},45065,t=>{t.q("/GunitVerse/_next/static/media/reactive-portfolio.02bdsb38wydcj.jpg")},65374,t=>{t.q("/GunitVerse/_next/static/media/career-assistant.0v2yw9-z8t1xz.png")}]);

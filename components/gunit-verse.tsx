@@ -32,6 +32,7 @@ import { Progress } from "@/components/ui/progress"
 import Image from "next/image"
 import profileImg from "../public/profile.jpg"
 import reactivePortfolioImg from "../public/reactive-portfolio.jpg"
+import dashboardImg from "../public/career-assistant.png"
 
 const projects = [
   {
@@ -43,6 +44,16 @@ const projects = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     link: "https://gunitag.vercel.app",
     github: "#",
+  },
+  {
+    id: 2,
+    title: "Career Assistant",
+    description: "AI-powered career guidance platform with chat, roadmaps, skill gap analysis, interview prep, and resume analysis",
+    image: dashboardImg,
+    category: "Full Stack",
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind", "Supabase", "Gemini AI"],
+    link: "https://career-assistant-syei.vercel.app",
+    github: "https://github.com/GunitAgarwal2394/Career-Assistant",
   },
 ]
 

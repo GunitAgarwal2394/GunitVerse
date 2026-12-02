@@ -1,7 +1,9 @@
+const isDev = process.env.NODE_ENV === "development";
+
 const nextConfig = {
   output: "export",
-  basePath: "/GunitVerse",
-  assetPrefix: "/GunitVerse/",
+  basePath: isDev ? "" : "/GunitVerse",
+  assetPrefix: isDev ? "" : "/GunitVerse/",
   images: {
     unoptimized: true,
   },
